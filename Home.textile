@@ -1,1 +1,0 @@
-Welcome to the assignforce181210 Wiki! The purpose of this Wiki is to help guide SalesForce Development teams based on past experiences. Within this Wiki, you'll find retrospectives in which will go over things that worked for past teams, and things that didn't quite go well. Thank you for taking the time to read them, and good luck!
