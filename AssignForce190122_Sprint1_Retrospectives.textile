@@ -24,5 +24,18 @@ Patrick:
 Nate: 
 1.	Good dev-op handling, very organized. And good recovery from Git Gate. Good team work, and good team dynamics. 
 2.	I could have had more initiative, needs to communicate more often. Humbleness [Oscar specifically] Task delegation could be better. 
-3.	“Adequate” because it was satisfactory, could have been better. 
+3.	“Adequate” because it was satisfactory, could have been better.
+
+
+What worked well for us?
+* Efficient collaboration allowed us to tackle issues quickly
+
+What did not work well for us?
+* Git sync issues
+* Too much time spent on git/sfdx
+
+What actions can we take to improve our process going forward?
+* Assign one person to work on issue when it arises so that others can continue to make progress during the sprint instead of everyone focusing on the issue. 
+
+ 
 
