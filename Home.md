@@ -16,18 +16,16 @@ Documentation = Documentation_Team Name_Iteration#
 [Sprint2_Trainer Batch Testing__2](https://github.com/j-colson419/assignforce181210/wiki/Sprint2_Trainer-Batch-Testing__2)
 
 #### Batch
-[General Documentation](#)
+[General Documentation](#)  
 [Comments](##Comments)
 #### PTO  
 [Headers](#headers)  
-
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
 #### Trainers
 #### Testing
-[General Documentation](#headers) 
- 
+[General Documentation](#headers)  
 [Comments](#emphasis) 
 
 
