@@ -12,5 +12,8 @@ Documentation = Documentation_Team Name_Iteration#
 ##### Iteration 2 
 [Sprint1_Batch_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_Batch_2)  
 [Sprint1_PTO_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_PTO_2)  
+[Sprint2_TeamLead_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint2_TeamLead_2)
+[Sprint2_Trainer Batch Testing__2] (https://github.com/j-colson419/assignforce181210/wiki/Sprint2_Trainer-Batch-Testing__2)
+
 
 
