@@ -99,8 +99,6 @@ Get Code in. Batch helped bring JS over Apex Controller that had filtering by Br
 ## Robert
 * Prioritize on the requirements instead of vscode and github.
 * Something that could have been done differently, was when the trainer and batch team merged, a lot of the progress and goals the batch team had been focusing on, were forgotten about when the teams merged. All the work, planning, and logic seemed to also have been overtaken by a few members causing an unequal distribution of work. There was a lack of communication among members, which as a result, caused many of the requirements of the project to not be finished, such as calling from the database once, the target capacity may not of been implemented also. There were more than enough individuals to work on a given task, yet the distribution of workload remained with a few members who took on rewriting logic when it was not yet necessary. There also seemed to be a high priority on non-requirements such as big-o notation, and rewriting logic, when requirements should have been fulfilled first, then other details.
-* The first thing that could be changed would be to implement the requirements not started.
-* The second would be to readjust changed logic to call from the database once;
 # Dennis
 * Communicate more with Team.
 * Learn the meaning of the existing code.
