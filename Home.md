@@ -19,8 +19,8 @@ Documentation = Documentation_Team Name_Iteration#
 [Documentation](#)  
 [Comments](##Comments)
 #### PTO  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
+[Documentation](#)  
+[Comments](##Comments) 
 
 #### Trainers
 #### Testing
