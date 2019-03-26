@@ -17,6 +17,8 @@ Documentation = Documentation_Team Name_Iteration#
 
 #### Batch
 [General Documentation](#)
+[Headers](#headers)  
+[Emphasis](#emphasis) 
 [Comments](##Comments)
 
 
