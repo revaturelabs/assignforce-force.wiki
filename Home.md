@@ -32,7 +32,7 @@ ___
 
 #### Testing
 [General Documentation](#headers) todo  
-[Comments](#emphasis) todo  
+[Comments](https://github.com/j-colson419/assignforce181210/wiki/Testing) todo/started  
 
 
 
