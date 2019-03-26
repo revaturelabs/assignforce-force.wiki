@@ -8,8 +8,8 @@ Documentation = Documentation_Team Name_Iteration#
 
 ##### Index 
 [Naming Conventions](https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions)  
-[Emphasis](#emphasis)  
 
 ##### Sprint Ceremony Docs
+[Iteration 2 Sprint 1](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_Batch_2)  
 
 
