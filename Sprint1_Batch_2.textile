@@ -1,0 +1,9 @@
+What worked well for us?
+* Efficient collaboration allowed us to tackle issues quickly
+
+What did not work well for us?
+* Git sync issues
+* Too much time spent on git/sfdx
+
+What actions can we take to improve our process going forward?
+* Assign one person to work on issue when it arises so that others can continue to make progress during the sprint instead of everyone focusing on the issue. 
