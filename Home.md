@@ -21,10 +21,10 @@ ___
 
 #### Batch
 [Documentation](https://github.com/j-colson419/assignforce181210/wiki/Batch)
- >Controller   
-  * Server-side Filtering  
-* Daylight Savings Fix  
-* Future Implementations  
+ > * Controller   
+ > * Server-side Filtering  
+ > * Daylight Savings Fix  
+ > * Future Implementations  
 <!--[Comments](##Comments) todo   -->
 #### PTO  
 [Documentation](#) todo  
