@@ -1,0 +1,3 @@
+Tests go over Apex classes, their code, and their functionality. They are written as Apex classes themselves and work using Apex's testing framework.
+
+All test classes, methods, and their helper classes must be preceded by an `@isTest` tag in the line above. This ensures that the class and method are parsed and run as tests, and so that code coverage doesn't check that they be covered by tests. There is also the `@TestSetup` tag. It is used to annotate a test class' setup method, which is used to perform any DML statements that will run before every test in the class.
