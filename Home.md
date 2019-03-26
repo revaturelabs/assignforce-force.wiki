@@ -9,7 +9,8 @@ ___
 # Index
 
 ## Design Docs
-[Naming Conventions](https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions)  
+[Naming Conventions](https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions)AssignForce190122_Naming_Conventions
+  
 
 ### Iteration 2 
 ___
