@@ -10,6 +10,6 @@ Documentation = Documentation_Team Name_Iteration#
 [Naming Conventions](https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions)  
 
 ##### Sprint Ceremony Docs
-[Iteration 2 Sprint 1](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_Batch_2)  
+[Sprint1_Batch_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_Batch_2)  
 
 
