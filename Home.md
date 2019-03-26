@@ -25,7 +25,7 @@ ___
 ⋅⋅⋅Server-side Filtering  
 ⋅⋅⋅Daylight Savings Fix  
 ⋅⋅⋅Future Implementations  
-[Comments](##Comments) todo   
+<!--[Comments](##Comments) todo   -->
 #### PTO  
 [Documentation](#) todo  
 [Comments](#Comments) todo   
