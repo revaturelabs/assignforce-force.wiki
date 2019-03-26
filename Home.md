@@ -21,8 +21,7 @@ Documentation = Documentation_Team Name_Iteration#
 #### PTO  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
-    
-<a name="headers"/>
+
 #### Trainers
 #### Testing
 [General Documentation](#headers)  
