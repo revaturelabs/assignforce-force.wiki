@@ -23,6 +23,9 @@ Documentation = Documentation_Team Name_Iteration#
 [Comments](#Comments) 
 
 #### Trainers
+[Documentation](#)  
+[Comments](##Comments)
+
 #### Testing
 [General Documentation](#headers)  
 [Comments](#emphasis) 
