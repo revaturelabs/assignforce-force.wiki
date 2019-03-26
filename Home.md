@@ -6,10 +6,10 @@ Retrospectives = Sprint#_Team Name_Iteration#
 
 Documentation = Documentation_Team Name_Iteration#
 
-##### Design Docs
+### Design Docs
 [Naming Conventions](https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions)  
 
-##### Iteration 2 
+### Iteration 2 
 [Sprint1_Batch_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_Batch_2)  
 [Sprint1_PTO_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_PTO_2)  
 [Sprint2_TeamLead_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint2_TeamLead_2)
@@ -18,12 +18,15 @@ Documentation = Documentation_Team Name_Iteration#
 #### Batch
 [General Documentation](#)
 [Comments](##Comments)
-##### Table of Contents  
+#### PTO  
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
 <a name="headers"/>
 ## Headers
+#### PTO  
+[General Documentation](#headers)  
+[Comments](#emphasis) 
 
 
 
