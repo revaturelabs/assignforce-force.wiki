@@ -32,10 +32,10 @@ ___
 
 #### Trainers
 [Documentation_Trainers_2](https://github.com/j-colson419/assignforce181210/wiki/Documentation_Trainers_2)  
-⋅⋅⋅Controller   
-⋅⋅⋅Server-side Filtering  
-⋅⋅⋅Daylight Savings Fix  
-⋅⋅⋅Future Implementations  
+* Controller   
+* Server-side Filtering  
+* Daylight Savings Fix  
+* Future Implementations  
  
 [Comments](##Comments) todo  
 
