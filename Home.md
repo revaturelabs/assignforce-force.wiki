@@ -10,6 +10,6 @@ Documentation = Documentation_Team Name_Iteration#
 [Headers](#headers)  
 [Emphasis](#emphasis)  
 ...snip...    
-<a #https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions name="headers"/>
+<a https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions name="headers"/>
 ## Headers
 
