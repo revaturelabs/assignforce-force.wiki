@@ -20,8 +20,8 @@ ___
 [Sprint2_Trainer Batch Testing__2](https://github.com/j-colson419/assignforce181210/wiki/Sprint2_Trainer-Batch-Testing__2)
 
 #### Batch
-[Documentation](#)  todo
-[Comments](##Comments) todo
+[Documentation](#) todo  
+[Comments](##Comments) todo   
 #### PTO  
 [Documentation](#)  todo
 [Comments](#Comments) 
