@@ -6,9 +6,9 @@ Retrospectives = Sprint#_Team Name_Iteration#
 
 Documentation = Documentation_Team Name_Iteration#
 ___
-## Index
+# Index
 
-### Design Docs
+## Design Docs
 [Naming Conventions](https://github.com/j-colson419/assignforce181210/wiki/AssignForce190122_Naming_Conventions)  
 
 ### Iteration 2 
