@@ -6,9 +6,3 @@ Retrospectives = Sprint#_Team Name_Iteration#
 
 Documentation = Documentation_Team Name_Iteration#
 
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
