@@ -1,3 +1,5 @@
+This document is for detailing scripts related to Trainers.
+
 # Relevant Scripts
 ## Classes
 * afAvailListContainerApexController.cls
@@ -11,6 +13,8 @@
 * afExtBatchesApexControllerTest.cls
 
 ## Lightning Components
+* afNewBatchAndAvailabilityComponents
+  * afNewBatchAndAvailabilityComponents.cmp
 * afAvailabilityListContainer
   * afAvailabilitiyListContainer.cmp
   * afAvailabilityListContainer.css
@@ -37,3 +41,10 @@
 
 ## Events
 * ExternalTrainerSelected.evt
+
+
+***
+
+# Details
+
+##
