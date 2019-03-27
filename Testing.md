@@ -32,6 +32,8 @@ Classes currently covered by testing:
 * afTrainingBatchesApexContorller
 * afTrainingTriggerHelper
 
+Specifics of each test class and the test cases therein can be found in the comments of the test file itself. 
+
 ## Future Implementations
 
 The intent is to maintain 100% code coverage for Apex and Javascript code while also accounting for all categorically different test cases. For Apex, this means updating and adding tests as existing code is modified and as new functionality is implemented. For Javascript, this entails writing an entirely new suite of tests to cover that section of functionality. Javascript tests should follow the same practices as Apex tests (naming conventions, AAA, accounting for multiple test cases), albeit using the Lightning Test Service instead of the testing framework for Apex.
