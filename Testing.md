@@ -32,7 +32,7 @@ Classes currently covered by testing:
 * afTrainingBatchesApexContorller
 * afTrainingTriggerHelper
 
-Specifics of each test class and the test cases therein can be found in the comments of the test file itself. 
+Specifics of any given test class and the test cases therein can be found in the comments of the test files themselves. 
 
 ## Future Implementations
 
