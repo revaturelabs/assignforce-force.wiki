@@ -32,8 +32,7 @@ ___
  > * Daylight Savings Fix  
  > * Future Implementations  
 <!--[Comments](##Comments) todo   -->
-#### PTO  
-[Documentation](#) todo  
+#### PTO   
 [Comments](#Comments) todo   
 
 #### Trainers
