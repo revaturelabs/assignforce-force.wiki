@@ -35,13 +35,13 @@ Remove Einstein, package permissions from admin profile (force-app/main/default/
 * Packaging2PromoteVersion
 There may be more, depending on org types. To remove one, delete the whole xml element:
 
-    `<userPermissions>
+    <userPermissions>
 
          <enabled>SOME_BOOLEAN</enabled>
 
          <name>PERMISSION_NAME</name>
 
-    </userPermissions>`
+    </userPermissions>
 
 
 ## Deploying to your Org
