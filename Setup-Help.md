@@ -13,6 +13,7 @@
 The easiest way to get the project set up is to run the Setup.exe script provided SOMEWHERE. It takes 2 command line arguments:  
 * Desired name of the folder that will house your git repo
 * Desired alias for the org  
+
 This script sets up your git repo, creates an sfdx project, authorizes your org, and deploys the source to it. If you use it, you don't need anything else in this article.
 
 ### Initialize your git repo
@@ -28,6 +29,7 @@ You'll need to remove a few permissions from the admin profile in order to deplo
 * ManagePropositions
 * ManageRecommendationStrategies
 * Packaging2PromoteVersion  
+
 There may be more, depending on org types. To remove one, delete the whole xml element:  
 `<userPermissions>`  
      `    <enabled>SOME_BOOLEAN</enabled>`  
