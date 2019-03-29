@@ -1,4 +1,4 @@
-##Introduction
+## Introduction
 The Batch documentation describes some of the changes and future implementations on the Batch tab. It includes components to create new batches and view batches visually in a timeline.
 
 ## Base Master Controller
