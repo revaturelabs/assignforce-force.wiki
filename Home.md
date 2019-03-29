@@ -13,6 +13,8 @@ ___
   
 
 ### Iteration 2 
+## Setup Help
+[Setup Help](https://github.com/j-colson419/assignforce181210/wiki/Setup-Help)
 ___
 #### Ceremony Docs
 [Sprint1_Batch_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint1_Batch_2)
