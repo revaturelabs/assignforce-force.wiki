@@ -23,7 +23,7 @@ ___
 
 [Sprint2_TeamLead_2](https://github.com/j-colson419/assignforce181210/wiki/Sprint2_TeamLead_2)
 
-[Sprint2_Trainer Batch Testing__2](https://github.com/j-colson419/assignforce181210/wiki/Sprint2_Trainer-Batch-Testing__2)
+[Sprint2_Retrospective__2](https://github.com/j-colson419/assignforce181210/wiki/Sprint2_Trainer-Batch-Testing__2)
 
 #### Batch
 [Documentation_Batch_2](https://github.com/j-colson419/assignforce181210/wiki/Documentation_Batch_2)
