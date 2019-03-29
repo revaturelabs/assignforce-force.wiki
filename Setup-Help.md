@@ -75,6 +75,7 @@ Now we just need to deploy the source to your newly authorized org. Email templa
 sfdx force:source:deploy --sourcepath force-app\\main\\default\\email -u YourDesiredOrgAlias
 sfdx force:source:deploy -x manifest/package.xml -u YourDesiredOrgAlias
 ```
+NOTE: the `\\` works on Windows environments, but may need to be switched to `/` on Unix machines. I'm not sure and I don't own a Unix machine to test.
 
 # For VSCode Users
 
