@@ -8,7 +8,7 @@
 # For SFDX CLI Users
 
 ## Script
-The easiest way to get the project set up is to run the Setup.exe script provided SOMEWHERE. It takes 2 command line arguments:  
+The easiest way to get the project set up is to run the Setup.exe script provided in the Readme. It takes 2 command line arguments:  
 * Desired name of the folder that will house your git repo
 * Desired alias for the org  
 
