@@ -1,10 +1,10 @@
+3/25/2019
 SubTeams and members
 * Batch:     Sharif, Robert, Dennis, Kweku
 * Trainers:  JD, Jake, Brandon, Ron, Jon
 * PTO:       Evan, Patrick, Nate, Oscar
 * Testing:   Ian, Dan, Rafael, Serjey
 
-3/25/2019
 # Summary: 
 Sprint 2 consisted heavily of code leading up to the code freeze. Interaction between teams and team members increased as PTO was being fully implemented, external trainers were being added and batch team were completing timeline fixes and moving logic to server side. The batch team, PTO team, and trainer teams merged members with some PTO team members going over to the testing team. During this sprint, code coverage was increased to 100%. Daily stand ups each morning depicted issues with logic and moving information across to server side logic. Our major issues consisted of learning how events worked, how information is sent from component to controller to apex and back. During the merge, team leads worked together to oversee requirements that spanned over multiple subgroups and attempted to ensure that work was being delegated properly to keep people who working on prior tasks still working under those merged tasks. ex: PTO on timeline, timeline members from Batch team and PTO team working together. In this sprint, external trainers were also implemented into the system. All code and admin changes to orgs were retrieved using SFDX and then pushed to subteam branches and sent to testing in 4 testing pulls and 2 pulls to production.
 
