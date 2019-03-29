@@ -33,7 +33,7 @@ ___
  > * Future Implementations  
 <!--[Comments](##Comments) todo   -->
 #### PTO   
-[Comments](#Comments) todo   
+[PTO Comments]((https://github.com/j-colson419/assignforce181210/wiki/PTOComments)  
 
 #### Trainers
 [Documentation_Trainers_2](https://github.com/j-colson419/assignforce181210/wiki/Documentation_Trainers_2) jon finish?
