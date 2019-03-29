@@ -16,7 +16,7 @@ This script sets up your git repo, creates an sfdx project, authorizes your org,
 
 ## Initialize your git repo
 You can set up your git repo in 2 ways.
-1.  from the parent folder
+1.  Clone the repo:
 ```
 git clone https://github.com/j-colson419/assignforce181210.git
 ```
