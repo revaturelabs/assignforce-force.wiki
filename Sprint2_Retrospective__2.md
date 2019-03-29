@@ -1,8 +1,8 @@
 SubTeams and members
--Batch:     Sharif, Robert, Dennis, Kweku
--Trainers:  JD, Jake, Brandon, Ron, Jon
--PTO:       Evan, Patrick, Nate, Oscar
--Testing:   Ian, Dan, Rafael, Serjey
+* Batch:     Sharif, Robert, Dennis, Kweku
+* Trainers:  JD, Jake, Brandon, Ron, Jon
+* PTO:       Evan, Patrick, Nate, Oscar
+* Testing:   Ian, Dan, Rafael, Serjey
 
 3/25/2019
 # Summary: 
