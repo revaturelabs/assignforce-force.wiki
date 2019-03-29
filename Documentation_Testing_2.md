@@ -6,6 +6,11 @@ These individual unit tests' logic can be thought of as consisting of three sect
 
 There is some behavior that is common to multiple test classes. This is implemented in the utility classes like `UtilityMethod` and `CreateAssignForceData`, so that all test classes that use that common functionality can call it from the utility classes rather than repeating code in multiple test classes. 
 
+## Utility Class / Create Assign Force Data .cls
+The utility class contains methods for creation of test data and is utilized in test methods either via static reference or including the code itself in the test setup. 
+
+The CreateAssignForceData.cls contains methods that will populate the org with data for hands-on testing within the app. To create the necessary records, call the methods anonymously. The utility class can also be utilized in the same manner, except the creation of users is limited by licenses in production, so creation of users must either be facilitated manually, or a new method could be written that creates users and then in a subsequent transaction deactivates the user, as a user can not be inserted as deactivated. 
+
 ## Coverage
 
 Currently all Apex classes are 100% covered by tests which account for multiple test cases (e.g. positive, negative, edge-cases, etc.). Javascript code for Lightning components is not currently covered; it requires a different approach to testing than using the Apex testing framework.
