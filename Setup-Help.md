@@ -1,22 +1,20 @@
-# Project Setup
-
-## PREREQUISITES
+# PREREQUISITES
 * Clean DE org with My Domain set up
     * OR a fresh trailhead playground
 * Dev hub enabled in your org
 * Git installed and configured
 * sfdx installed and configured
 
-## For SFDX CLI Users
+# For SFDX CLI Users
 
-### Script
+## Script
 The easiest way to get the project set up is to run the Setup.exe script provided SOMEWHERE. It takes 2 command line arguments:  
 * Desired name of the folder that will house your git repo
 * Desired alias for the org  
 
 This script sets up your git repo, creates an sfdx project, authorizes your org, and deploys the source to it. If you use it, you don't need anything else in this article.
 
-### Initialize your git repo
+## Initialize your git repo
 You can set up your git repo in 2 ways.
 1. `git clone https://github.com/j-colson419/assignforce181210.git` from the parent folder
 2. Navigate to the folder that will be the repo and run the 3 commands:  
@@ -26,7 +24,7 @@ git remote add origin https://github.com/j-colson419/assignforce181210.git`
 git pull
 ```  
 
-### Adjusting Files
+## Adjusting Files
 You'll need to remove a few permissions from the admin profile in order to deploy successfully. Don't worry, you don't need them. The admin profile is located at `force-app/main/default/profiles/admin.profile-meta.xml`, and you need to remove the following permissions:
 * ManagePropositions
 * ManageRecommendationStrategies
@@ -78,16 +76,16 @@ sfdx force:source:deploy --sourcepath force-app\\main\\default\\email -u YourDes
 sfdx force:source:deploy -x manifest/package.xml -u YourDesiredOrgAlias
 ```
 
-## For VSCode Users
+# For VSCode Users
 
-### Setting up SFDX
+## Setting up SFDX
 ```
 Ctrl-Shift-P --> SFDX: Create Project with Manifest
 Ctrl-Shift-P --> SFDX: Authorize an Org
 Ctrl-Shift-P --> SFDX: Authorize a Dev Hub
 ```  
 
-### Setting up Git
+## Setting up Git
 Navigate to the terminal in VS Code
 
 ```
@@ -100,7 +98,7 @@ Checkout your branch
 
 `Bottom left --> Select your branch`
 
-### Adjusting Files
+## Adjusting Files
 As above, remove Einstein and package permissions from admin profile (force-app/main/default/profiles/admin.profile-meta.xml):
 * ManagePropositions
 * ManageRecommendationStrategies
@@ -115,7 +113,7 @@ There may be more, depending on org types. To remove one, delete the whole xml e
 ```
 
 
-### Deploying to your Org
+## Deploying to your Org
 Deploy metadata to the org, email templates first because reasons. Just trust me on this
 
 ```
