@@ -45,7 +45,8 @@ If you find you need to remove any other permissions, adjust the first command a
 
 ## Setting up SFDX
 You'll need to create an SFDX project in order to retrieve or deploy. Run the following command:  
-```echo '{
+```
+echo '{
   "packageDirectories": [
     {
       "path": "force-app",
@@ -55,7 +56,8 @@ You'll need to create an SFDX project in order to retrieve or deploy. Run the fo
   "namespace": "",
   "sfdcLoginUrl": "https://login.salesforce.com",
   "sourceApiVersion": "45.0"
-}' > sfdx-project.json```  
+}' > sfdx-project.json
+```  
 
 If you're on Windows command prompt, you may need to remove newlines, so do this instead:  
 `echo { "packageDirectories": [ { "path": "force-app", "default": true } ], "namespace": "", "sfdcLoginUrl": "https://login.salesforce.com", "sourceApiVersion": "45.0" } > sfdx-project.json`
