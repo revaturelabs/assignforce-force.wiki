@@ -72,6 +72,7 @@ Attributes -
 * hasSelected: Checks to see if a trainer was selected.
 * hasPending - Boolean to check if there are any pending PTO requests.
 * hasApproved - Boolean to check if there are any approved PTO requests.
+* ExternalTrainerId - Id for external trainers, used for displaying batches and list view information.
 
 Events - 
 * Name=TrainerIsSelected type=TrainerSelected: fired by the afTrainerAvailabilityListItem component when the select button is pressed, it sets the trainerId param to that particular user(Trainer).
@@ -90,6 +91,7 @@ Events -
 * Name=UpdateChartEvent: fired by the FilterChartComponent component to regather the data that needs to be displayed on the chart.
 * Data
 * Name=SetLocationsEvent: fired by
+* name=ExternalTrainerId: fired by afExternalTrainersTabListViewItem component to bring a specific Id to be handled in afExternalTrainerTabBatches
 
 Components - 
 * afTrainerAvailabilityListItem: List item used to populate the afAvailabilityListContainer
