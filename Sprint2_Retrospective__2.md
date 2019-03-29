@@ -1,143 +1,148 @@
+SubTeams and members
+-Batch:     Sharif, Robert, Dennis, Kweku
+-Trainers:  JD, Jake, Brandon, Ron, Jon
+-PTO:       Evan, Patrick, Nate, Oscar
+-Testing:   Ian, Dan, Rafael, Serjey
 
 3/25/2019
 # Summary: 
-Get Code in. Batch helped bring JS over Apex Controller that had filtering by Brandon and Jake. Sharif and JD oversaw the merge while Ian did testing. Jon and Ron worked on External Trainers. 100% Code Coverage.
+Sprint 2 consisted heavily of code leading up to the code freeze. Interaction between teams and team members increased as PTO was being fully implemented, external trainers were being added and batch team were completing timeline fixes and moving logic to server side. The batch team, PTO team, and trainer teams merged members with some PTO team members going over to the testing team. During this sprint, code coverage was increased to 100%. Daily stand ups each morning depicted issues with logic and moving information across to server side logic. Our major issues consisted of learning how events worked, how information is sent from component to controller to apex and back. During the merge, team leads worked together to oversee requirements that spanned over multiple subgroups and attempted to ensure that work was being delegated properly to keep people who working on prior tasks still working under those merged tasks. ex: PTO on timeline, timeline members from Batch team and PTO team working together. In this sprint, external trainers were also implemented into the system. All code and admin changes to orgs were retrieved using SFDX and then pushed to subteam branches and sent to testing in 4 testing pulls and 2 pulls to production.
 
 # What things went well this Sprint:
 ## JD
-* Shuffling Team Members to account for needed resources
-* Groups could talk to each other
+* **Resource allocation**: As requirements were hashed out, we shuffled teams around to account for needed tasks.
+* **Subgroup inter-communication**: When the merged happened, groups were able to collaborate better with each other.
 ## Jake
-* Figure out what needed to be done on our own
-* Communication with conjoined group
+* **Interaction and clear direction**: Able to figure out better what requirements were and how to go about doing them.
+* **Subgroup inter-communication**: Conjoined groups were able to talk and plan out requirements with each other.
 ## Brandon
-* Communication
-* Willing to meet up after work
+* **Communication**: Increased communication among groups
+* **Work ethic**: Members were willing to meet up after work and talk past hours to fix and update requirements
 ## Jon
-* Done more work this sprint then last
-* Team switch went well. Being able to gather information between teams
+* **Work ethic**: More work was done this sprint than last sprint.
+* **Resource management**: Team switch went well with being able to gather information between teams.
 ## Ron
-* Bringing together the teams
-* Keeping up with the tasks
+* **Resource management**: Bringing together the teams went really well.
+* **Time management**: Were able to keep up with tasks.
 ## Sharif
-* Dividing up the work to get a lot done
-* Feels like JD did good with resource allocation
-* Everybody could contribute in some way
+* **Resource management**: Dividing up the work allowed us to get a lot done.
+* **Contribution**: During this sprint, everybody was able to contribute to requirements.
 ## Robert
-* One thing that went well during the project was for a period of time, the batch team had a goal and clear path ahead, in terms of calling from the database once, and moving logic from the client side to server side
-* Communication and working together went well during the first half of the second week, prior to the merging of the batch and trainer team
+* **Clarity/Goal Orientation**: The batch team had a goal and clear path ahead. Was able to implement the goals of calling from the database once, and moving logic from the client side to server side. 
+* **Inter-communication**: Communication and working together went well within the batch team.
 ## Dennis
-* Communication between the teams and the group stand ups
-* People had good work ethic
+* **Communication**: Lots of communication between the teams and the group during daily stand ups. Having a larger 15 minute stand up allowed us to hear more about/from each requirement
+* **Work Ethic**: During this sprint, members had good increased work ethic.
 ## Kweku
-* Splitting up the Batch team
-* Leaders did good with figuring out Git
-* Communication
+* **Resource Management**: Splitting up the Batch team allowed batch team members to focus on specific sub tasks.
+* **Collaboration**: Team members did good with figuring out Git branches and getting git collaboration figured out.
 ## Ian
-* Leads came together over the past weekend to finish the project.
-* Team Coordination
+* **Collaboration**: Team members came together over the past weekend to finish the project.
+* **Team Coordination**: Merge helped teams coordinate requirements
 ## Dan
-* Team Leads did good with coming together
-* Co-workers did good with merging
+* **Leadership**: Team Leads did good with coming together and delegating tasks.
+* **Collaboration**: Co-workers did good with merging.
 ## Rafael
-* Stand ups as a group. Best aspect of communication
-* Availability to help
+* **Communication**: Best aspect of communication was changing daily stand ups from subgroups to daily stand ups as a larger merged group.
+* **Work Ethic**: Members made themselves available to help others.
 ## Serjey
-* 100% Code Coverage
-* Allocate resources well
+* **Testing**: 100% Code Coverage
+* **Resource Management**: Resources were allocated well.
 ## Evan
-* Got to interact with code more and feel more involved
+* **Involvement**: Got to interact with code more and felt influenced more to work.
 ## Patrick
-* Teams handle the merge fairly well
+* **Resource Management**: Teams were able to handle the merge fairly well and stay on task.
 ## Oscar
-* Highchart was able to be cleared up
+* **Code Clarity**: High chart was able to be cleared up.
 ## Nate
-* Fixed main issues with the highchart
+* **Code Clarity**: Fixed main issues with the high chart.
+
 
 # What things could be changed in future Sprints:
 ## JD
-* Create User Story Points to gauge how difficult a task would be
-* More Inner Communication
+* **Story Points**: Create User Story Points to gauge how difficult a task would be.
+* **Communication**: More Inner Communication.
 ## Jake
-* Limit the size of the group to smaller groups
+* **Group Sizing**: Limit the size of the group to smaller groups.
 ## Brandon
-* Relay team lead information to other members
+* **Inter-communication**: Relay team lead information to other members.
 ## Jon
-* Spread out our work
-* Lack of communication on a personal level and delegation of work
+* **Requirement Allocation**: Spread out our work.
+* **Communication/Delegation**: Lack of communication on a personal level and delegation of work.
 ## Ron
-* Understanding the tasks at hand better
+* **Comprehension**: Understanding the tasks at hand better.
 ## Sharif
-* Divide the work based on people’s strengths
-* Planning for issues/looking through code/project as a whole
+* **Requirement Allocation**: Divide the work based on people’s strengths.
+* **Foresight/Hindsight**: Planning for issues. Looking through code/project as a whole.
 ## Robert
-* The first thing that could be changed would be to implement the requirements not started
-* The second would be to readjust changed logic to call from the database once
+* **Time/Task Management**: Implement requirements that were not started yet.
+* **Database efficiency**: Re-adjust logic to call from the database once.
 ## Dennis
-* Delegate tasks based on people’s skills
+* **Requirement Allocation**: Delegate tasks based on people’s skills.
 ## Kweku
-* Still could communicate more with getting on the same page
+* **Synchronization**: Could still use more communication to get more members on the same page. ex: Like when trying to transfer client-side to server-side, communication of requirements and processes weren't effectively shared.
 ## Ian
-* Delegate more There was a lot of lead focused work near the end even though crunch went well
-* Time Management
+* **Delegation**: Team leads to delegate more and members to complete tasks.
+* **Time Management**: There was a lot of lead focused work near the end, Despite this coding though the time crunch went well.
 ## Dan
-* Delegate work better
+* **Delegation**: Delegate work better so team members are given tasks equally.
 ## Rafael
-* More delegation. Most work fell on team leads
-* Have stand ups like were reporting to someone
-* Don’t work in isolation, felt disconnect from group
+* **Delegation**: More delegation. Most work fell on team leads.
+* **Daily Stand Ups**: Have stand ups like were reporting to someone.
+* **Isolated Working**: Don’t work in isolation. Didn’t see other people’s work enough.
 ## Serjey
-* Control Planning..
-* More granular Gantts/Tasks
+* **Task Management**: Control Planning, like having a more granular Gantt/Task assignment.
 ## Evan
-* When merging teams have a little more of a plan so things transition
-  smoother  
+* **Planning**: When merging teams have a little more of a plan so things transition smoother. 
 ## Patrick
-* Had issues pulling files from git that deleted some files of mine
+* **Version Control**: Had issues pulling files from git that deleted some files of mine.
 ## Oscar
-* Team shuffling caused a lot of miscommunications on tasks
+* **Communication**: Team shuffling caused a lot of miscommunications on tasks.
 ## Nate
-* Team merging caused a noticeable decrease in communication 
+* **Communication**: Team merging caused a noticeable decrease in communication.
+
 
 # If you could go back, what would you do differently:
 ## JD
-* Felt like he took too much from Batch Team, would take a step back
+* **Team Boundaries**: Felt like he took overstepped too much into Batch Team, would take a step back and rely more on chain of command with Batch Team Sub-team Lead.
 ## Jake
-* Laying out groups differently, there was a bit too much overlap
+* **Team Structure**: Laying out groups differently. There was a bit too much overlap for the initial four sub-teams.
 ## Brandon
-* Dedicate to research lightning component
+* **Research**: Dedicate to research lightning components.
 ## Jon
-* Talk more with the team and spread work across sprints evenly
+* **Communication**: Talk more with the team and spread work across sprints evenly
 ## Ron
-* Finding out where people’s strengths were
+* **Strengths/Weaknesses**: Finding out where people’s strengths were.
 ## Sharif
-* Approach Git differently/Learn more about gitignore
-* Look at code in more detail
+* **Effective Use of Git**: Approach Git differently. Learn more about gitignore.
+* **Code Review**: Look at old code in more detail before getting into coding requirements.
 ## Robert
-* Prioritize on the requirements instead of vscode and github.
-* Something that could have been done differently, was when the trainer and batch team merged, a lot of the progress and goals the batch team had been focusing on, were forgotten about when the teams merged. All the work, planning, and logic seemed to also have been overtaken by a few members causing an unequal distribution of work. There was a lack of communication among members, which as a result, caused many of the requirements of the project to not be finished, such as calling from the database once, the target capacity may not of been implemented also. There were more than enough individuals to work on a given task, yet the distribution of workload remained with a few members who took on rewriting logic when it was not yet necessary. There also seemed to be a high priority on non-requirements such as big-o notation, and rewriting logic, when requirements should have been fulfilled first, then other details.
+* **Less focus on Version Control/Using Deployment Tools**: Prioritize on the requirements instead of vscode and github.
+* **Goal Oriented Focus**: When the trainer and batch team merged, a lot of the original progress and goals the batch team had been focusing on, were forgotten about when the teams merged. 
+* **Equal Distribution of Work**: Some team members overtook the work, planning, and logic of some requirements and delegation was not given to other members causing an unequal distribution of work. There were enough people to implement new requirements, however the distribution of workload remained with a few members while other members did not get delegated new requirements.
+* **Communication**: Lack of communication among members after the merge. This caused less productivity on implementation of requirements and some requirements to go unfinished.
+* **More focus on requirements**: Requirements like calling from the database once and having the target capacity filtering were unfinished. Less focus should have been placed on performance, big-o-notation, and rewriting logic, and instead more focus should have been placed on fulfilling requirements.
 # Dennis
-* Communicate more with Team
-* Learn the meaning of the existing code
+* **Communication**: Communicate more with Team.
+* **Code Review**: Learn the meaning of the existing code.
 ## Kweku
-* Split up the Tasks better
-* We could’ve collaborated sooner
+* **Task Delegation/Collaboration**: Split up the Tasks better and we could’ve collaborated sooner.
 ## Ian
-* Spread out the work so it's not a lot on the leads
-* Teach Git sooner
+* **Task Delegation**: Spread out the work so it's not a lot on the leads.
+* **Learn proper git usage**: Teach Git sooner.
 ## Dan
-* Should’ve sent over Testing Members sooner
+* **Team Structure Management**: Should’ve sent over Testing Members sooner.
 ## Rafael
-* Set time aside to learn Git
-* Try to use Scratch Org instead of Playground
+* **Learn proper git usage**: Set time aside to learn Git.
+* **Lean scratch orgs**: Try to use Scratch Org instead of Playground.
 ## Serjey
-* Reschedule Panels/Interviews
-* Move away from Testing Team
+* **Outside requirements affecting productivity**: Reschedule Panels/Interviews
+* **Team structure management**: Less members in the Testing Team initially and then more members to be added after, rather than the other way around.
 ## Evan
-* Plan out who needed to do what before merging teams
+* **Pre-planning**: Plan out who needed to do what before merging teams
 ## Patrick
-* Learn more about git before trying to use it
+* **Learn proper git usage**: Learn more about git before trying to use it
 ## Oscar
-* Plan tasks for people to do after merging teams 
+* **Pre-planning**: Plan tasks for people to do after merging teams 
 ## Nate
-* Figure out git before trying to handle projects
+* **Learn proper git usage**: Figure out git before trying to handle projects
