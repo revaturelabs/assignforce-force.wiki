@@ -6,7 +6,7 @@ The trainer team recently reworked filtering logic in _afAvailListContainerApexC
 When a new batch is created, that new record should be added to an existing attribute that contains the queried data instead of re-querying as the _afAvailabilityListContainer_ apex controller appears to be doing.
 
 ## Server-side Filtering
-Filtering for locations, rooms, and trainers were all moved from the client JavaScript controller to a master Apex controller. So the filter logic was moved from the _afAvailabilityListContainerController.js_ and _afNewBatchAndAvailabilityComponentsController.js_ to the _afNewBatchAndAvailabilityComponentsController.apxc_.
+Filtering for locations, rooms, and trainers were all moved from the client JavaScript controller to its Apex controller. So the filter logic was moved from the _afAvailabilityListContainerController.js_ to _afAvailListContainerApexController_.
 
 ## Scheduling batch over daylight savings fix
 Prior to the fix, scheduling a batch over daylight savings would cause the end date to end on a Thursday rather than on Friday. To fix this issue we used an if statement to check if the current end date ended on a Thursday using the condition endDate.getUTCDate === 4. endDate.getUTCDate being the calculated end date from the start date and 4 being Thursday since getUTCDate returns the days of the week from 0 to 6 starting on Sunday. Once the condition is met, we added 1 to the date variable so that it would be Friday instead of Thursday.
