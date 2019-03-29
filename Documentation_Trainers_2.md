@@ -4,15 +4,12 @@ This document is for detailing scripts related to Trainers.
 ## Classes
 * afAvailListContainerApexController.cls
   * Even though the name is slightly different, this Apex Controller is for the afAvailabilityListContainer Lightning Component.
-* afAvailListContainerApexControllerTest.cls
 * afNewBatchFormApexController.cls
-* afNewBatchFormApexControllerTest.cls
+  * Controller did not have anything added to it, but there should be edits to this in later iterations.
 * afExtTrainersTabListViewApexController.cls
-* afExtTabListViewApexControllerTest.cls
+  * Controller used for querying all trainers and getting their skills.
 * afExtTrainerBatchesApexController.cls
-* afExtBatchesApexControllerTest.cls
-* afNewBatchAndAvailabilityApexController.cls
-* afNewBatchandAvailApexControllerTest.cls
+  * class for dealing with batches. Right now it just displays, but functionality to delete or update the batches would be cool.
 
 ## Lightning Components
 * afNewBatchAndAvailabilityComponents
@@ -23,26 +20,37 @@ This document is for detailing scripts related to Trainers.
   * afAvailabilityListContainerController.js
 * afNewBatchForm
   * afNewBatchForm.cmp
+    * External Trainer field was added. Provides a value to the External_Trainer__c field in Trainings.
   * afNewBatchForm.css
   * afNewBatchFormController.js
+    * Added the External_Trainer__c field to onSuccess for adding it to a new batch.
   * afNewBatchFormHelper.js
+    * Added a line in the clear function to remove a value in the field when the 'x' button is selected.
 * afExtTrainersTabListView
   * afExtTrainersTabListView.cmp
+    * Builds a container for displaying all of the External Trainers in a list.
   * afExtTrainersTabListView.css
   * afExtTrainersTabListViewController.js
+    * Contains an action to call the apex controller to get the list of trainers
   * afExtTrainersTabListViewHelper.js
+    * gets required data, similar to the list view item helper. 
 * afExtTrainersTabBatches
   * afExtTrainerTabBatches.cmp
+    * Component that displays current and ongoing batch information for an external trainer.
   * afExtTrainersTabBatches.css
   * afExtTrainersTabBatchesController.js
+    * sets a recordset for fields
   * afExtTrainersTabBatchesHelper.js
+    * Allows to get data, modify data, and add the data to the array. 
 * afExtTrainersTabListViewItem
   * afExtTrainersTabListViewItem.cmp
+    * Component to iteratively display external trainers in rows, calls a select button as well as displays data.
   * afExtTrainersTabListViewItem.css
   * afExtTrainersTabListViewItemController.js
+    * Controller to display data, and include select button functionality.
 
 ## Events
-* ExternalTrainerSelected.evt
+  * name=ExternalTrainerId: fired by afExternalTrainersTabListViewItem component to bring a specific Id to be handled in afExternalTrainerTabBatches
 
 
 ***
@@ -63,7 +71,7 @@ This component is a 2-tab component that displays a sorted list of Trainers (Use
 4. Available
 5. Not Available
 
-//External Trainer details to be filled out by Jon.
+
 
 ## afExtTrainersTabListView
 
