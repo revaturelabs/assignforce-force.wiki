@@ -56,7 +56,7 @@ This is the component that will be displayed on the Batch tab on the Org. This c
 This component is the New Batch Form displayed on the left side of the Batch tab. This component is used in conjunction with **afAvailabilityListContainer** to allow Users to easily schedule a new Training__c record. Note that Batch and Training__c can be used interchangably; Batch is the term used by Revature while Training__c is the custom object used to represent it.
 
 ## afAvailibilityListContainer
-This component is a 2-tab component that displays a sorted list of Trainers (Users with Trainer Profile and Role) in 1 tab and a sorted list of Rooms__c in the other. The list of Trainers are sorted in order of Available, Experience, and Location.A Trainer is experienced if they have a Skill__c that matches the Training Track selected in the New Batch Form. The tiers are as follows:
+This component is a 2-tab component that displays a sorted list of Trainers (Users with Trainer Profile and Role) in 1 tab and a sorted list of Rooms__c in the other. The list of Trainers are sorted in order of Available, Experience, and Location. A Trainer is experienced if they have a Skill__c that matches the Training Track selected in the New Batch Form. The tiers are as follows:
 1. Available, Experienced, and At Location
 2. Available and Experienced
 3. Available and At Location
@@ -64,3 +64,11 @@ This component is a 2-tab component that displays a sorted list of Trainers (Use
 5. Not Available
 
 //External Trainer details to be filled out by Jon.
+
+## afExtTrainersTabListView
+
+## afExtTrainersTabBatches
+
+## afExtTrainersTabListViewItem
+
+## ExternalTrainerSelected Event
