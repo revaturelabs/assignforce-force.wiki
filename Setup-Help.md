@@ -31,8 +31,8 @@ Remove Einstein, package permissions from admin profile (force-app/main/default/
 There may be more, depending on org types. To remove one, delete the whole xml element:
 
 `<userPermissions>`  
-     `<enabled>SOME_BOOLEAN</enabled>`  
-     `<name>PERMISSION_NAME</name>`  
+     `    <enabled>SOME_BOOLEAN</enabled>`  
+     `    <name>PERMISSION_NAME</name>`  
 `</userPermissions>`
 
 
