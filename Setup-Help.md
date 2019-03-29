@@ -2,7 +2,7 @@
 
 ## PREREQUISITES
 * Clean DE org with My Domain set up
-*     OR a fresh trailhead playground
+    * OR a fresh trailhead playground
 * Dev hub enabled in your org
 * Git installed and configured
 * sfdx installed and configured
@@ -30,10 +30,10 @@ Remove Einstein, package permissions from admin profile (force-app/main/default/
 * Packaging2PromoteVersion
 There may be more, depending on org types. To remove one, delete the whole xml element:
 
-    `<userPermissions>  
-         <enabled>SOME_BOOLEAN</enabled>  
-         <name>PERMISSION_NAME</name>  
-    </userPermissions>`
+`<userPermissions>  
+     <enabled>SOME_BOOLEAN</enabled>  
+     <name>PERMISSION_NAME</name>  
+</userPermissions>`
 
 
 ## Deploying to your Org
