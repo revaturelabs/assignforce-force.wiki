@@ -106,7 +106,8 @@ Checkout your branch
 As above, remove Einstein and package permissions from admin profile (force-app/main/default/profiles/admin.profile-meta.xml):
 * ManagePropositions
 * ManageRecommendationStrategies
-* Packaging2PromoteVersion
+* Packaging2PromoteVersion  
+
 There may be more, depending on org types. To remove one, delete the whole xml element:
 
 ```
