@@ -3,7 +3,7 @@
 Utilize various highchart api to change the timeline structure
 
 ## Batch Timeline - Nate
-So guys, the way the batch timeline works is:
+So guys, the way the batch timeline works:
 * Queries the information needed from the apex controller
 * Formats that data into JSON and sends it to the JS helper for formatting
 * From there it goes into the JS controller for event management
